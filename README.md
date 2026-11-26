@@ -2,7 +2,7 @@
 
 Sitio estático de presentación profesional (Studio V12): producto, sistemas e IA aplicada, con ProjectVTT como caso de estudio principal.
 
-**Web publicada:** https://ethanmorenodev.github.io/portfolio/
+**Web publicada:** https://ethanmorenodev.github.io/portfolio/ · [English version](README.en.md)
 
 ## Características
 
@@ -43,6 +43,10 @@ Para editar textos y enlaces, modifica `index.html`; para estilos, `styles.css`;
 ## Despliegue
 
 Publicado con **GitHub Pages** desde la rama `main`, carpeta raíz (`/`). Cualquier push a `main` actualiza la web automáticamente.
+
+## URL canónica y espejos
+
+La URL canónica es **https://ethanmorenodev.github.io/portfolio/** y así se declara en el `<link rel="canonical">` y en Open Graph. El antiguo despliegue de Netlify (`https://ethanmorenogomez.netlify.app`) se mantiene como espejo histórico; si este repositorio vuelve a desplegarse en Netlify, `netlify.toml` redirige todo el tráfico a la URL canónica con un 301. Configurar un dominio propio requiere que Ethan aporte el dominio y sus registros DNS.
 
 ## Notas de contenido
 

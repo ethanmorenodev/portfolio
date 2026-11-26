@@ -1,0 +1,24 @@
+name: Check live site
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+  deployment_status:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    if: github.event_name != 'deployment_status' || github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check homepage and key assets
+        run: |
+          base="https://ethanmorenodev.github.io/portfolio"
+          for path in / /styles.css /script.js /assets/og-card.png /CV_Ethan_Moreno.pdf; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" --retry 3 --retry-delay 3 "$base$path")
+            echo "$code  $base$path"
+            [ "$code" = "200" ] || exit 1
+          done

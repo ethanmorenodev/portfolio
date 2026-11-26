@@ -1,0 +1,11 @@
+# Despliegue legacy en Netlify (https://ethanmorenogomez.netlify.app).
+# La URL canónica es GitHub Pages; este archivo redirige cualquier despliegue
+# futuro de este repositorio en Netlify hacia la URL canónica.
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "https://ethanmorenodev.github.io/portfolio/:splat"
+  status = 301
+  force = true

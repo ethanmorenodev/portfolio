@@ -1,0 +1,30 @@
+name: Validate portfolio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check JavaScript syntax
+        run: node --check script.js
+
+      - name: Check local assets, anchors and metadata
+        run: python3 scripts/check_site.py
+
+      - name: Verify generated CV matches source variant
+        run: |
+          cmp -s CV_Ethan_Moreno.pdf cv/CV_Ethan_Moreno_General.pdf \
+            && echo "OK: CV principal sincronizado con la variante General" \
+            || { echo "ERROR: el CV principal difiere de cv/CV_Ethan_Moreno_General.pdf"; exit 1; }
