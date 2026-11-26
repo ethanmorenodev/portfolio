@@ -30,5 +30,5 @@ Ejecutadas sobre una copia local servida con `python -m http.server` en Chromium
 
 ## Notas
 
-- Las cifras de pruebas de ProjectVTT (230 backend, 79 web y 1 smoke test) proceden de una ficha técnica del 10/11/2026 no incluida en este repositorio y **no se reejecutaron** para este portfolio.
-- El sitio no incluye código fuente de ProjectVTT ni credenciales.
+- Las cifras de pruebas de ProjectVTT se toman del repositorio público de código (61 unitarias, 293 de integración, 14 E2E y 5 de rendimiento en backend; 262 pruebas web, más el smoke test del cliente de escritorio). Se reportan tal como figuran en el proyecto y **no se reejecutaron** para este portfolio.
+- El código fuente de ProjectVTT está publicado en https://github.com/ethanmorenodev/projectvtt bajo licencia MIT. Este sitio no incluye credenciales ni secretos.

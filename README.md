@@ -50,8 +50,8 @@ La URL canónica es **https://ethanmorenodev.github.io/portfolio/** y así se de
 
 ## Notas de contenido
 
-- La sección de ProjectVTT se basa en la revisión documental del **10 de noviembre de 2026**. El stack y las versiones son propuestas pendientes de confirmación, y el ruleset inicial está abierto (ADR-005). Las cifras de pruebas proceden de una ficha técnica no incluida aquí; no se reejecutaron. Ver `VERIFICACION.md`.
-- El código de ProjectVTT no se publica en este repositorio; aquí están el caso de estudio y su documentación abierta.
+- La sección de ProjectVTT refleja el **repositorio público de código** (https://github.com/ethanmorenodev/projectvtt): MVP completado, builds y pruebas verificadas en noviembre de 2026 y post-MVP en curso. Las cifras se reportan tal como figuran en el proyecto; no se reejecutaron para este sitio. Ver `VERIFICACION.md`.
+- El código de ProjectVTT está publicado bajo licencia MIT; su documentación de producto y arquitectura está en https://github.com/ethanmorenodev/projectvtt-docs.
 - Todas las variantes del CV de `cv/` son públicas y se generan desde `cv-source/cv_data.json` con `build_cvs.py`.
 - Las capturas están etiquetadas como vistas tempranas de desarrollo cuando corresponde.
 - No se incluyen secretos, credenciales ni código propietario de terceros.

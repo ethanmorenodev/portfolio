@@ -47,8 +47,8 @@ Edit text and links in `index.html`, styles in `styles.css` and behaviour in `sc
 
 ## Content notes
 
-- The ProjectVTT section is based on a documentation review dated **10 November 2026**. Stack and versions are proposals pending confirmation; the initial ruleset is open (ADR-005). Test figures come from a technical sheet not included here and were not re-run — see `VERIFICACION.md`.
-- ProjectVTT source code is not published in this repository; the case study and its open documentation are.
+- The ProjectVTT section reflects the **public code repository** (https://github.com/ethanmorenodev/projectvtt): completed MVP, builds and tests verified in November 2026, post-MVP in progress. Figures are reported as recorded in the project and were not re-run for this site — see `VERIFICACION.md`.
+- ProjectVTT source code is published under the MIT license; product and architecture docs live at https://github.com/ethanmorenodev/projectvtt-docs.
 - All CV variants in `cv/` are public and generated from `cv-source/cv_data.json` via `build_cvs.py`.
 - No credentials, tokens or third-party proprietary code are included.
 
